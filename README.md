@@ -1,16 +1,70 @@
-# React + Vite
+# Simple Calculator With React.js
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple calculator application built with React.js and Vite to practice React fundamentals through a real-world project.
 
-Currently, two official plugins are available:
+## About
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This project is part of my React learning journey. The goal is to understand and apply React concepts by building a calculator application step by step.
 
-## React Compiler
+At the current stage, the project focuses on designing and structuring the user interface using React components and CSS Modules. Calculator functionality has not been implemented yet and will be added as I continue learning React.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Screenshot
 
-## Expanding the ESLint configuration
+![Calculator UI](./screenshots/ui.png)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Current Features
+
+* Calculator user interface
+* Component-based structure
+* CSS Modules for styling
+* Responsive layout foundation
+* Organized project structure
+
+## Planned Features
+
+* Addition, subtraction, multiplication, and division
+* React state management with Hooks
+* Button click handling
+* Display updates
+* Clear and delete operations
+* Input validation
+* Keyboard support
+* Improved user experience
+
+## Built With
+
+* React.js
+* Vite
+* JavaScript (ES6+)
+* CSS Modules
+
+## Learning Goals
+
+This project is helping me practice:
+
+* React Components
+* JSX
+* Props
+* State Management
+* Event Handling
+* React Hooks
+* Modular CSS Architecture
+* Project Organization
+
+## Project Status
+
+🚧 Work In Progress
+
+The project currently contains only the UI design. Functional calculator operations will be implemented gradually as I learn more React concepts and best practices.
+
+## Future Updates
+
+As I continue learning React, I plan to expand this project by implementing calculator logic, improving component architecture, and refining the user experience.
+
+## Acknowledgements
+
+This project is built for educational purposes and serves as a practical way to learn React through hands-on development.
+
+## License
+
+This project is open source and available under the MIT License.
